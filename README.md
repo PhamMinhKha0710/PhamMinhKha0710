@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/pixel-hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/pixel-hero-light.svg" />
-  <img src="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/pixel-hero-light.svg" alt="Pham Minh Kha — R&D Backend Engineer" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/pixel-hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/pixel-hero-light.svg" />
+  <img src="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/pixel-hero-light.svg" alt="Pham Minh Kha — R&D Backend Engineer" width="100%" />
 </picture>
 
 <sub><b>PMK::LAB/0710</b> — backend systems, databases & automation.</sub>
@@ -13,9 +13,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/terminal-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/terminal-light.svg" />
-  <img src="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/terminal-light.svg" alt="PMK Systems Console" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/terminal-light.svg" />
+  <img src="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/terminal-light.svg" alt="PMK Systems Console" width="100%" />
 </picture>
 
 ### `> technologies`
@@ -33,9 +33,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/field-notes-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/field-notes-light.svg" />
-  <img src="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/main/assets/field-notes-light.svg" alt="PMK Field Notes" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/field-notes-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/field-notes-light.svg" />
+  <img src="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/main/assets/field-notes-light.svg" alt="PMK Field Notes" width="100%" />
 </picture>
 
 <div align="center">
@@ -60,9 +60,9 @@
   <br />
   <div align="center">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/output/github-contribution-grid-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/output/github-contribution-grid-snake.svg" />
-      <img alt="Contribution trail" src="https://raw.githubusercontent.com/PhamMinhKha0710/Profile/output/github-contribution-grid-snake.svg" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/output/github-contribution-grid-snake.svg" />
+      <img alt="Contribution trail" src="https://raw.githubusercontent.com/PhamMinhKha0710/PhamMinhKha0710/output/github-contribution-grid-snake.svg" />
     </picture>
   </div>
 </details>
